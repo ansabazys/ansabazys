@@ -24,7 +24,7 @@ for freelance work? do reach, [let's talk](https://mail.google.com/mail/?view=cm
 
 `AWS` `Bootstrap` `Expressjs` `Figma` `Firebase` `Framer` `Git` `Linux` `MongoDB` `MySql` `Nginx` `NodeJS` `PostMan` `ReactJS` `Sass` `TypeScript` `JavaScript` `HTML` `CSS` `Express` `Ubuntu` `VS-Code` `Rabbit-MQ` `Docker`
 
-#### 📊 this week i spent my time on:
+<!-- #### 📊 this week i spent my time on:
 <!--START_SECTION:waka-->
 
 ```txt
@@ -33,4 +33,4 @@ TypeScript   1 hr 21 mins          ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣀⣀⣀⣀⣀
 JSON         0 secs                ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   00.05 %
 ```
 
-<!--END_SECTION:waka-->
+<!--END_SECTION:waka--> -->
